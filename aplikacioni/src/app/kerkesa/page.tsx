@@ -1,19 +1,16 @@
-import Link from "next/link"
+
+import Link from "next/link";
 
 export default function Kerkesa() {
-    return (
-        <main>
-        <Link href= "/" >
-        ← Kthehu te lista
-        </Link>
+  return (
+    <main>
+      <h1>Kerkesa per vend</h1>
 
-        < h1 > Kërkesa për vend </h1>
+      <p>
+        Zgjedhe nje udhetim nga lista per te derguar kerkesen.
+      </p>
 
-            < p > Simulim: Në pritje </p>
-
-                < Link href = "/" >
-                    Kthehu te lista
-                        </Link>
-                        </main>
-  )
+      <Link href="/">Kthehu te lista</Link>
+    </main>
+  );
 }
