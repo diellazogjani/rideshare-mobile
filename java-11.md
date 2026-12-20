@@ -63,3 +63,11 @@ Testimin e aplikacionit me dy llogari, pranimin e kerkesave, hapjen e njoftimeve
 
 ## Pas dorëzimit të parë — përditëso më vonë
 Ky seksion mund të mbetet kështu në dorëzimin e parë. Pas përgjigjes, shto linkun e Issue-t, commit-in e kontrolluar dhe çfarë duhet korrigjuar. GREEN teknik nuk provon funksionimin. Java 11 është për feedback dhe progres, pa pikë shtesë laboratori.
+
+Pas dorezimit te pare, kontrolli automatik kaloi me sukses 2/2 kontrolle teknike.
+
+Raporti java-11.md u gjet dhe nuk ishte bosh.
+Projekti Next.js permban package.json me komandat dev dhe build.
+Commit-i i kontrolluar: b80526b352184c572b29aa31d9b0371e9b80e7a6.
+Linku i Issue-t: https://github.com/arbenl/arbenl-mobile-assignments-2026-2027/issues/1349
+Nuk u raportua ndonje gabim teknik qe kerkon korrigjim.
