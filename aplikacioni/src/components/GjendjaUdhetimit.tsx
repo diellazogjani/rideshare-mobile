@@ -140,7 +140,7 @@ export default function GjendjaUdhetimit({
 
       if (!response.ok) {
         setMesazhi(
-          data.code === "pa_vende"
+          data.rezultati === "pa_vende"
             ? "Nuk ka me vende te lira."
             : "Kerkesa nuk u pranua. Provo perseri."
         );
