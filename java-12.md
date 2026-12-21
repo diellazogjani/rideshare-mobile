@@ -77,3 +77,10 @@ Provat e realizuara treguan se serveri refuzon veprimet e palejuara dhe nuk lejo
 
 ## Pas dorëzimit të parë
 Ky seksion mund të mbetet kështu fillimisht. Më pas shto linkun e Issue-t, commit-in e kontrolluar dhe çfarë përmirësove. Përgjigjja 2/2 kontrollon strukturën e raportit dhe package.json; nuk teston automatikisht sigurinë, databazën apo garën mes shkrimeve dhe nuk është notë.
+
+Pas dorezimit, kontrolli automatik kaloi me sukses 2/2 kontrolle teknike.
+Raporti java-12.md u gjet dhe nuk ishte bosh.
+Projekti Next.js permban package.json me komandat dev dhe build.
+Commit-i i kontrolluar: a78f5ff03731abf5d431b561340dcfca07ae6219.
+Linku i Issue-t: https://github.com/arbenl/arbenl-mobile-assignments-2026-2027/issues/1350
+Nuk u raportua ndonje gabim teknik qe kerkon korrigjim.
