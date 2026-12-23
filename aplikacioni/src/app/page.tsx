@@ -11,8 +11,10 @@ export default async function Home() {
   let preferimetFillestare: string[];
 
   try {
-    udhetimet = await lexoUdhetimet();
-    preferimetFillestare = await lexoPreferimet();
+    [udhetimet, preferimetFillestare] = await Promise.all([
+    lexoUdhetimet(),
+    lexoPreferimet(),
+]);
   } catch {
     return (
       <main>
