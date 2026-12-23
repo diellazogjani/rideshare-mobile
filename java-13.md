@@ -38,5 +38,5 @@ Përdor të njëjtën metrikë me të njëjtën njësi dhe kushtet e mësipërme
 
 ## Dorëzimi
 
-- Lidhja e Issue-t, pasi ta hapësh: Do te vendoset pas dorezimit.
-- Çfarë korrigjova, nëse kërkoi korrigjim kontrolli: Ne pritje te kontrollit automatik.
+- Lidhja e Issue-t, pasi ta hapësh:  https://github.com/arbenl/arbenl-mobile-assignments-2026-2027/issues/1392
+- Çfarë korrigjova, nëse kërkoi korrigjim kontrolli: Nuk u kerkua asnje korrigjim. Kontrolli automatik kaloi 2/2 kontrolle teknike. Versioni i kontrolluar: 4e09a81d989502a034b5bdb1ae1397f91f63e021.
